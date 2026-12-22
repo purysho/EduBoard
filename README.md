@@ -170,3 +170,8 @@ it.
 
 For a licence on other terms (for example to build EduBoard into a closed product), contact
 privacy@edu-board.com.
+
+<!-- purysho-education-collection -->
+## Purysho education collection
+
+This project is part of the Purysho educational software portfolio, built around teacher control and practical classroom needs. Explore the [classroom tool catalogue](https://purysho.github.io/#tools) or the [developer portfolio](https://github.com/purysho). Consult this repository's own licence, release notes and limitations before deployment.
